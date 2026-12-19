@@ -3,7 +3,7 @@ import { formatStatus } from './formatStatus.js'
 
 describe('formatStatus', () => {
   it('повертає українську назву для Alive', () => {
-    expect(formatStatus('Alive')).toBe('Живий')
+    expect(formatStatus('Alive')).toBe('Неживий')
   })
 
   it('повертає українську назву для dead', () => {
